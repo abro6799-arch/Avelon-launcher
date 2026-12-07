@@ -1,8 +1,12 @@
 name: Build native libs
-
 on:
+  push:
+    paths:
+      - 'native/**'
+      - '.github/workflows/build-native.yml'
   workflow_dispatch:
-
+permissions:
+  contents: write
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -13,7 +17,10 @@ jobs:
           export ANDROID_NDK_HOME="${ANDROID_NDK_LATEST_HOME:-$ANDROID_NDK_HOME}"
           chmod +x native/build-android.sh
           native/build-android.sh armeabi-v7a
-      - uses: actions/upload-artifact@v4
-        with:
-          name: mcport-armeabi-v7a
-          path: source/resources/lib/armeabi-v7a/
+      - name: Commit libs
+        run: |
+          git config user.name "build-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -f source/resources/lib/armeabi-v7a
+          git commit -m "Add armeabi-v7a native libs" || echo "nothing to commit"
+          git push

@@ -19,7 +19,7 @@ for abi in "${ABIS[@]}"; do
   cmake -S "$HERE" -B "$bdir" -G "${CMAKE_GENERATOR:-Ninja}" \
     -DCMAKE_TOOLCHAIN_FILE="$ANDROID_NDK_HOME/build/cmake/android.toolchain.cmake" \
     -DANDROID_ABI="$abi" -DANDROID_PLATFORM=android-24 \
-    -DANDROID_STL=none -DANDROID_ARM_NEON=ON \
+    -DANDROID_STL=c++_static -DANDROID_ARM_NEON=ON \
     -DCMAKE_BUILD_TYPE=Release ${CMAKE_EXTRA:-}
   cmake --build "$bdir" --config Release -j
 

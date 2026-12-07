@@ -1,23 +1,150 @@
--- The C compiler identification is Clang 21.0.0
--- The CXX compiler identification is Clang 21.0.0
--- Detecting C compiler ABI info
--- Detecting C compiler ABI info - done
--- Check for working C compiler: /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang - skipped
--- Detecting C compile features
--- Detecting C compile features - done
--- Detecting CXX compiler ABI info
--- Detecting CXX compiler ABI info - done
--- Check for working CXX compiler: /usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++ - skipped
--- Detecting CXX compile features
--- Detecting CXX compile features - done
-CMake Error at build/armeabi-v7a/_deps/openal_soft-src/CMakeLists.txt:3 (cmake_minimum_required):
-  Compatibility with CMake < 3.5 has been removed from CMake.
-
-  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
-  to tell CMake that the project requires at least <min> but has been updated
-  to work with policies introduced by <max> or earlier.
-
-  Or, add -DCMAKE_POLICY_VERSION_MINIMUM=3.5 to try configuring anyway.
-
-
--- Configuring incomplete, errors occurred!
+In file included from /home/runner/work/Avelon-launcher/Avelon-launcher/native/build/armeabi-v7a/_deps/openal_soft-src/core/buffer_storage.h:7:
+/home/runner/work/Avelon-launcher/Avelon-launcher/native/build/armeabi-v7a/_deps/openal_soft-src/common/alnumeric.h:19:38: warning: identifier '_i64' preceded by whitespace in a literal operator declaration is deprecated [-Wdeprecated-literal-operator]
+   19 | inline constexpr int64_t operator "" _i64(unsigned long long int n) noexcept { return static_cast<int64_t>(n); }
+      |                          ~~~~~~~~~~~~^~~~
+      |                          operator""_i64
+/home/runner/work/Avelon-launcher/Avelon-launcher/native/build/armeabi-v7a/_deps/openal_soft-src/common/alnumeric.h:20:39: warning: identifier '_u64' preceded by whitespace in a literal operator declaration is deprecated [-Wdeprecated-literal-operator]
+   20 | inline constexpr uint64_t operator "" _u64(unsigned long long int n) noexcept { return static_cast<uint64_t>(n); }
+      |                           ~~~~~~~~~~~~^~~~
+      |                           operator""_u64
+2 warnings generated.
+[67/96] Building CXX object _deps/openal_soft-build/CMakeFiles/OpenAL.dir/core/bsinc_tables.cpp.o
+[68/96] Building CXX object _deps/openal_soft-build/CMakeFiles/OpenAL.dir/core/devformat.cpp.o
+[69/96] Building CXX object _deps/openal_soft-build/CMakeFiles/OpenAL.dir/core/cubic_tables.cpp.o
+[70/96] Building CXX object _deps/openal_soft-build/CMakeFiles/OpenAL.dir/core/bformatdec.cpp.o
+[71/96] Building CXX object _deps/openal_soft-build/CMakeFiles/OpenAL.dir/core/except.cpp.o
+[72/96] Building CXX object _deps/openal_soft-build/CMakeFiles/OpenAL.dir/core/cpu_caps.cpp.o
+[73/96] Building CXX object _deps/openal_soft-build/CMakeFiles/OpenAL.dir/core/effectslot.cpp.o
+[74/96] Building CXX object _deps/openal_soft-build/CMakeFiles/OpenAL.dir/core/filters/biquad.cpp.o
+[75/96] Building CXX object _deps/openal_soft-build/CMakeFiles/OpenAL.dir/core/converter.cpp.o
+In file included from /home/runner/work/Avelon-launcher/Avelon-launcher/native/build/armeabi-v7a/_deps/openal_soft-src/core/converter.cpp:15:
+/home/runner/work/Avelon-launcher/Avelon-launcher/native/build/armeabi-v7a/_deps/openal_soft-src/common/alnumeric.h:19:38: warning: identifier '_i64' preceded by whitespace in a literal operator declaration is deprecated [-Wdeprecated-literal-operator]
+   19 | inline constexpr int64_t operator "" _i64(unsigned long long int n) noexcept { return static_cast<int64_t>(n); }
+      |                          ~~~~~~~~~~~~^~~~
+      |                          operator""_i64
+/home/runner/work/Avelon-launcher/Avelon-launcher/native/build/armeabi-v7a/_deps/openal_soft-src/common/alnumeric.h:20:39: warning: identifier '_u64' preceded by whitespace in a literal operator declaration is deprecated [-Wdeprecated-literal-operator]
+   20 | inline constexpr uint64_t operator "" _u64(unsigned long long int n) noexcept { return static_cast<uint64_t>(n); }
+      |                           ~~~~~~~~~~~~^~~~
+      |                           operator""_u64
+2 warnings generated.
+[76/96] Building CXX object _deps/openal_soft-build/CMakeFiles/OpenAL.dir/core/filters/splitter.cpp.o
+[77/96] Building CXX object _deps/openal_soft-build/CMakeFiles/OpenAL.dir/core/filters/nfc.cpp.o
+[78/96] Building CXX object _deps/openal_soft-build/CMakeFiles/OpenAL.dir/core/device.cpp.o
+[79/96] Building CXX object _deps/openal_soft-build/CMakeFiles/OpenAL.dir/core/fmt_traits.cpp.o
+In file included from /home/runner/work/Avelon-launcher/Avelon-launcher/native/build/armeabi-v7a/_deps/openal_soft-src/core/fmt_traits.cpp:4:
+In file included from /home/runner/work/Avelon-launcher/Avelon-launcher/native/build/armeabi-v7a/_deps/openal_soft-src/core/fmt_traits.h:8:
+In file included from /home/runner/work/Avelon-launcher/Avelon-launcher/native/build/armeabi-v7a/_deps/openal_soft-src/core/buffer_storage.h:7:
+/home/runner/work/Avelon-launcher/Avelon-launcher/native/build/armeabi-v7a/_deps/openal_soft-src/common/alnumeric.h:19:38: warning: identifier '_i64' preceded by whitespace in a literal operator declaration is deprecated [-Wdeprecated-literal-operator]
+   19 | inline constexpr int64_t operator "" _i64(unsigned long long int n) noexcept { return static_cast<int64_t>(n); }
+      |                          ~~~~~~~~~~~~^~~~
+      |                          operator""_i64
+/home/runner/work/Avelon-launcher/Avelon-launcher/native/build/armeabi-v7a/_deps/openal_soft-src/common/alnumeric.h:20:39: warning: identifier '_u64' preceded by whitespace in a literal operator declaration is deprecated [-Wdeprecated-literal-operator]
+   20 | inline constexpr uint64_t operator "" _u64(unsigned long long int n) noexcept { return static_cast<uint64_t>(n); }
+      |                           ~~~~~~~~~~~~^~~~
+      |                           operator""_u64
+2 warnings generated.
+[80/96] Building CXX object _deps/openal_soft-build/CMakeFiles/OpenAL.dir/core/context.cpp.o
+In file included from /home/runner/work/Avelon-launcher/Avelon-launcher/native/build/armeabi-v7a/_deps/openal_soft-src/core/context.cpp:13:
+In file included from /home/runner/work/Avelon-launcher/Avelon-launcher/native/build/armeabi-v7a/_deps/openal_soft-src/core/voice.h:17:
+In file included from /home/runner/work/Avelon-launcher/Avelon-launcher/native/build/armeabi-v7a/_deps/openal_soft-src/core/buffer_storage.h:7:
+/home/runner/work/Avelon-launcher/Avelon-launcher/native/build/armeabi-v7a/_deps/openal_soft-src/common/alnumeric.h:19:38: warning: identifier '_i64' preceded by whitespace in a literal operator declaration is deprecated [-Wdeprecated-literal-operator]
+   19 | inline constexpr int64_t operator "" _i64(unsigned long long int n) noexcept { return static_cast<int64_t>(n); }
+      |                          ~~~~~~~~~~~~^~~~
+      |                          operator""_i64
+/home/runner/work/Avelon-launcher/Avelon-launcher/native/build/armeabi-v7a/_deps/openal_soft-src/common/alnumeric.h:20:39: warning: identifier '_u64' preceded by whitespace in a literal operator declaration is deprecated [-Wdeprecated-literal-operator]
+   20 | inline constexpr uint64_t operator "" _u64(unsigned long long int n) noexcept { return static_cast<uint64_t>(n); }
+      |                           ~~~~~~~~~~~~^~~~
+      |                           operator""_u64
+2 warnings generated.
+[81/96] Building CXX object _deps/openal_soft-build/CMakeFiles/OpenAL.dir/core/fpu_ctrl.cpp.o
+[82/96] Building CXX object _deps/openal_soft-build/CMakeFiles/OpenAL.dir/core/mixer.cpp.o
+[83/96] Building CXX object _deps/openal_soft-build/CMakeFiles/OpenAL.dir/core/uiddefs.cpp.o
+[84/96] Building CXX object _deps/openal_soft-build/CMakeFiles/OpenAL.dir/core/helpers.cpp.o
+In file included from /home/runner/work/Avelon-launcher/Avelon-launcher/native/build/armeabi-v7a/_deps/openal_soft-src/core/helpers.cpp:19:
+/home/runner/work/Avelon-launcher/Avelon-launcher/native/build/armeabi-v7a/_deps/openal_soft-src/common/alnumeric.h:19:38: warning: identifier '_i64' preceded by whitespace in a literal operator declaration is deprecated [-Wdeprecated-literal-operator]
+   19 | inline constexpr int64_t operator "" _i64(unsigned long long int n) noexcept { return static_cast<int64_t>(n); }
+      |                          ~~~~~~~~~~~~^~~~
+      |                          operator""_i64
+/home/runner/work/Avelon-launcher/Avelon-launcher/native/build/armeabi-v7a/_deps/openal_soft-src/common/alnumeric.h:20:39: warning: identifier '_u64' preceded by whitespace in a literal operator declaration is deprecated [-Wdeprecated-literal-operator]
+   20 | inline constexpr uint64_t operator "" _u64(unsigned long long int n) noexcept { return static_cast<uint64_t>(n); }
+      |                           ~~~~~~~~~~~~^~~~
+      |                           operator""_u64
+2 warnings generated.
+[85/96] Building CXX object _deps/openal_soft-build/CMakeFiles/OpenAL.dir/core/logging.cpp.o
+[86/96] Building CXX object _deps/openal_soft-build/CMakeFiles/OpenAL.dir/core/mixer/mixer_c.cpp.o
+In file included from /home/runner/work/Avelon-launcher/Avelon-launcher/native/build/armeabi-v7a/_deps/openal_soft-src/core/mixer/mixer_c.cpp:7:
+/home/runner/work/Avelon-launcher/Avelon-launcher/native/build/armeabi-v7a/_deps/openal_soft-src/common/alnumeric.h:19:38: warning: identifier '_i64' preceded by whitespace in a literal operator declaration is deprecated [-Wdeprecated-literal-operator]
+   19 | inline constexpr int64_t operator "" _i64(unsigned long long int n) noexcept { return static_cast<int64_t>(n); }
+      |                          ~~~~~~~~~~~~^~~~
+      |                          operator""_i64
+/home/runner/work/Avelon-launcher/Avelon-launcher/native/build/armeabi-v7a/_deps/openal_soft-src/common/alnumeric.h:20:39: warning: identifier '_u64' preceded by whitespace in a literal operator declaration is deprecated [-Wdeprecated-literal-operator]
+   20 | inline constexpr uint64_t operator "" _u64(unsigned long long int n) noexcept { return static_cast<uint64_t>(n); }
+      |                           ~~~~~~~~~~~~^~~~
+      |                           operator""_u64
+2 warnings generated.
+[87/96] Building CXX object _deps/openal_soft-build/CMakeFiles/OpenAL.dir/core/mastering.cpp.o
+In file included from /home/runner/work/Avelon-launcher/Avelon-launcher/native/build/armeabi-v7a/_deps/openal_soft-src/core/mastering.cpp:15:
+/home/runner/work/Avelon-launcher/Avelon-launcher/native/build/armeabi-v7a/_deps/openal_soft-src/common/alnumeric.h:19:38: warning: identifier '_i64' preceded by whitespace in a literal operator declaration is deprecated [-Wdeprecated-literal-operator]
+   19 | inline constexpr int64_t operator "" _i64(unsigned long long int n) noexcept { return static_cast<int64_t>(n); }
+      |                          ~~~~~~~~~~~~^~~~
+      |                          operator""_i64
+/home/runner/work/Avelon-launcher/Avelon-launcher/native/build/armeabi-v7a/_deps/openal_soft-src/common/alnumeric.h:20:39: warning: identifier '_u64' preceded by whitespace in a literal operator declaration is deprecated [-Wdeprecated-literal-operator]
+   20 | inline constexpr uint64_t operator "" _u64(unsigned long long int n) noexcept { return static_cast<uint64_t>(n); }
+      |                           ~~~~~~~~~~~~^~~~
+      |                           operator""_u64
+2 warnings generated.
+[88/96] Building CXX object _deps/openal_soft-build/CMakeFiles/OpenAL.dir/core/mixer/mixer_neon.cpp.o
+In file included from /home/runner/work/Avelon-launcher/Avelon-launcher/native/build/armeabi-v7a/_deps/openal_soft-src/core/mixer/mixer_neon.cpp:8:
+/home/runner/work/Avelon-launcher/Avelon-launcher/native/build/armeabi-v7a/_deps/openal_soft-src/common/alnumeric.h:19:38: warning: identifier '_i64' preceded by whitespace in a literal operator declaration is deprecated [-Wdeprecated-literal-operator]
+   19 | inline constexpr int64_t operator "" _i64(unsigned long long int n) noexcept { return static_cast<int64_t>(n); }
+      |                          ~~~~~~~~~~~~^~~~
+      |                          operator""_i64
+/home/runner/work/Avelon-launcher/Avelon-launcher/native/build/armeabi-v7a/_deps/openal_soft-src/common/alnumeric.h:20:39: warning: identifier '_u64' preceded by whitespace in a literal operator declaration is deprecated [-Wdeprecated-literal-operator]
+   20 | inline constexpr uint64_t operator "" _u64(unsigned long long int n) noexcept { return static_cast<uint64_t>(n); }
+      |                           ~~~~~~~~~~~~^~~~
+      |                           operator""_u64
+2 warnings generated.
+[89/96] Building CXX object CMakeFiles/mcport.dir/src/audio.cpp.o
+[90/96] Building CXX object _deps/openal_soft-build/CMakeFiles/OpenAL.dir/core/voice.cpp.o
+In file included from /home/runner/work/Avelon-launcher/Avelon-launcher/native/build/armeabi-v7a/_deps/openal_soft-src/core/voice.cpp:4:
+In file included from /home/runner/work/Avelon-launcher/Avelon-launcher/native/build/armeabi-v7a/_deps/openal_soft-src/core/voice.h:17:
+In file included from /home/runner/work/Avelon-launcher/Avelon-launcher/native/build/armeabi-v7a/_deps/openal_soft-src/core/buffer_storage.h:7:
+/home/runner/work/Avelon-launcher/Avelon-launcher/native/build/armeabi-v7a/_deps/openal_soft-src/common/alnumeric.h:19:38: warning: identifier '_i64' preceded by whitespace in a literal operator declaration is deprecated [-Wdeprecated-literal-operator]
+   19 | inline constexpr int64_t operator "" _i64(unsigned long long int n) noexcept { return static_cast<int64_t>(n); }
+      |                          ~~~~~~~~~~~~^~~~
+      |                          operator""_i64
+/home/runner/work/Avelon-launcher/Avelon-launcher/native/build/armeabi-v7a/_deps/openal_soft-src/common/alnumeric.h:20:39: warning: identifier '_u64' preceded by whitespace in a literal operator declaration is deprecated [-Wdeprecated-literal-operator]
+   20 | inline constexpr uint64_t operator "" _u64(unsigned long long int n) noexcept { return static_cast<uint64_t>(n); }
+      |                           ~~~~~~~~~~~~^~~~
+      |                           operator""_u64
+2 warnings generated.
+[91/96] Building CXX object CMakeFiles/mcport.dir/src/display.cpp.o
+[92/96] Building CXX object _deps/openal_soft-build/CMakeFiles/OpenAL.dir/core/uhjfilter.cpp.o
+In file included from /home/runner/work/Avelon-launcher/Avelon-launcher/native/build/armeabi-v7a/_deps/openal_soft-src/core/uhjfilter.cpp:10:
+/home/runner/work/Avelon-launcher/Avelon-launcher/native/build/armeabi-v7a/_deps/openal_soft-src/common/alnumeric.h:19:38: warning: identifier '_i64' preceded by whitespace in a literal operator declaration is deprecated [-Wdeprecated-literal-operator]
+   19 | inline constexpr int64_t operator "" _i64(unsigned long long int n) noexcept { return static_cast<int64_t>(n); }
+      |                          ~~~~~~~~~~~~^~~~
+      |                          operator""_i64
+/home/runner/work/Avelon-launcher/Avelon-launcher/native/build/armeabi-v7a/_deps/openal_soft-src/common/alnumeric.h:20:39: warning: identifier '_u64' preceded by whitespace in a literal operator declaration is deprecated [-Wdeprecated-literal-operator]
+   20 | inline constexpr uint64_t operator "" _u64(unsigned long long int n) noexcept { return static_cast<uint64_t>(n); }
+      |                           ~~~~~~~~~~~~^~~~
+      |                           operator""_u64
+2 warnings generated.
+[93/96] Building CXX object CMakeFiles/mcport.dir/src/gl.cpp.o
+[94/96] Building CXX object _deps/openal_soft-build/CMakeFiles/OpenAL.dir/core/hrtf.cpp.o
+In file included from /home/runner/work/Avelon-launcher/Avelon-launcher/native/build/armeabi-v7a/_deps/openal_soft-src/core/hrtf.cpp:27:
+/home/runner/work/Avelon-launcher/Avelon-launcher/native/build/armeabi-v7a/_deps/openal_soft-src/common/alnumeric.h:19:38: warning: identifier '_i64' preceded by whitespace in a literal operator declaration is deprecated [-Wdeprecated-literal-operator]
+   19 | inline constexpr int64_t operator "" _i64(unsigned long long int n) noexcept { return static_cast<int64_t>(n); }
+      |                          ~~~~~~~~~~~~^~~~
+      |                          operator""_i64
+/home/runner/work/Avelon-launcher/Avelon-launcher/native/build/armeabi-v7a/_deps/openal_soft-src/common/alnumeric.h:20:39: warning: identifier '_u64' preceded by whitespace in a literal operator declaration is deprecated [-Wdeprecated-literal-operator]
+   20 | inline constexpr uint64_t operator "" _u64(unsigned long long int n) noexcept { return static_cast<uint64_t>(n); }
+      |                           ~~~~~~~~~~~~^~~~
+      |                           operator""_u64
+2 warnings generated.
+[95/96] Linking CXX shared library _deps/openal_soft-build/libopenal.so
+[96/96] Linking CXX shared library libmcport.so
+== armeabi-v7a ==
+total 11892
+-rwxr-xr-x 1 runner runner  1304104 Dec  7 17:28 libmcport.so
+-rwxr-xr-x 1 runner runner 10870312 Dec  7 17:28 libopenal.so
